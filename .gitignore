@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+logs/
+.fablink.pids
+.DS_Store
