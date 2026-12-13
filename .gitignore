@@ -5,3 +5,4 @@ data/
 logs/
 .fablink.pids
 .DS_Store
+docs/
